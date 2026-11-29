@@ -1,5 +1,7 @@
 # Faste Plugins Marketplace for Claude
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/mangerik-faste-plugins-evpeuz?v=e9bf99e259a8938126c724f57a2247ef)](https://m8ven.ai/mcp/mangerik-faste-plugins-evpeuz?s=readme)
+
 Official public plugin marketplace for **[Faste Media BaaS](https://faste.dev)** (`https://api.faste.dev/mcp`), compatible with **Claude Desktop**, **Cowork**, and **Claude Code**.
 
 Faste provides a single white-label gateway for 16 production AI image and video models with **Creative Projects & Cross-Session DAG Flow Graph** (`prj_*`), permanent media storage for active projects, integer Rupiah credits (`1 Credit = Rp 100`), QRIS balance top-ups, interactive **MCP Apps** media preview/playback/download widgets, automatic visual image inspection for Claude, scoped API key guardrails, and native **OAuth 2.1 + PKCE (`S256`)** sign-in.
