@@ -1,0 +1,76 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "dev.faste/faste-media-mcp",
+  "title": "Faste Media",
+  "description": "White-label AI image and video generation MCP server with 16 production models, Creative Projects & cross-session DAG Flow Graph, interactive MCP Apps Media Viewer & QRIS Top-Up widgets, pre-flight credit estimation (1 Credit = Rp 100), and 1-click OAuth 2.1 + PKCE sign-in.",
+  "version": "1.4.0",
+  "websiteUrl": "https://faste.dev/en/mcp",
+  "repository": {
+    "url": "https://github.com/mangerik/faste-plugins",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://api.faste.dev/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    },
+    {
+      "src": "https://api.faste.dev/faste-icon.webp",
+      "mimeType": "image/webp",
+      "sizes": ["192x192"]
+    },
+    {
+      "src": "https://faste.dev/plugins/claude-code/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["1024x1024"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.faste.dev/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional static Bearer API key (`Bearer sk_live_...`) for CI/headless clients. Interactive clients (Claude, Cursor, etc.) use automatic OAuth 2.1 + PKCE discovery via `https://api.faste.dev/.well-known/oauth-protected-resource`.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "homepage": "https://faste.dev/en",
+    "mcpLanding": "https://faste.dev/en/mcp",
+    "modelsCatalog": "https://faste.dev/en/models",
+    "pricing": "https://faste.dev/en/pricing",
+    "templates": "https://faste.dev/en/templates",
+    "documentation": "https://faste.dev/en/docs/mcp-server",
+    "openapi": "https://faste.dev/openapi.json",
+    "llmsTxt": "https://faste.dev/llms.txt",
+    "privacyPolicy": "https://faste.dev/privacy",
+    "termsOfService": "https://faste.dev/terms",
+    "changelog": "https://faste.dev/en/changelog",
+    "auth": {
+      "type": "oauth2.1",
+      "pkce": "S256",
+      "authorizationServerMetadata": "https://api.faste.dev/.well-known/oauth-authorization-server",
+      "protectedResourceMetadata": "https://api.faste.dev/.well-known/oauth-protected-resource",
+      "oneClickConsentUrl": "https://faste.dev/oauth/authorize"
+    },
+    "capabilities": {
+      "tools": 15,
+      "resources": 4,
+      "resourceTemplates": 2,
+      "prompts": 2,
+      "mcpAppsExtension": "io.modelcontextprotocol/ui"
+    },
+    "categories": [
+      "image-generation",
+      "video-generation",
+      "creative-workflows",
+      "developer-tools"
+    ]
+  }
+}
