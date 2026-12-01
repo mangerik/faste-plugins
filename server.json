@@ -63,7 +63,7 @@
       "tools": 15,
       "resources": 4,
       "resourceTemplates": 2,
-      "prompts": 2,
+      "prompts": 3,
       "mcpAppsExtension": "io.modelcontextprotocol/ui"
     },
     "categories": [

@@ -42,7 +42,7 @@ Then run `/mcp` to authenticate in 1 click via OAuth 2.1, or verify with `/check
 
 | Plugin | Version | Description |
 | :--- | :---: | :--- |
-| **[`faste-media`](./plugins/faste-media)** | `1.5.0` | Remote Streamable HTTP MCP (`https://api.faste.dev/mcp` via OAuth 2.1) with Creative Projects & DAG Flow Graph (`create_project`, `list_projects`, `get_project_graph`, `add_project_node`, `connect_project_nodes`), interactive MCP Apps Media Viewer & Multi-Currency Top-Up Card, `faste-media-gen` Agent Skill, and 5 slash commands (`/generate-image`, `/generate-video`, `/character-sheets`, `/check-balance`, `/topup-credits`). |
+| **[`faste-media`](./plugins/faste-media)** | `1.5.1` | Remote Streamable HTTP MCP (`https://api.faste.dev/mcp` via OAuth 2.1) with Creative Projects & DAG Flow Graph (`create_project`, `list_projects`, `get_project_graph`, `add_project_node`, `connect_project_nodes`), interactive MCP Apps Media Viewer & Multi-Currency Top-Up Card, `faste-media-gen` Agent Skill, and 5 slash commands (`/generate-image`, `/generate-video`, `/character-sheets`, `/check-balance`, `/topup-credits`). |
 
 ---
 

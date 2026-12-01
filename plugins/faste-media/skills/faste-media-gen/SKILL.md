@@ -68,6 +68,17 @@ If `status` is `queued` or `processing` (or `timed_out_waiting: true`):
 
 ---
 
+## Character Reference Sheet Standard (Single-Face 3-Panel Rule)
+
+Whenever the user asks to create a **character sheet** or **character reference sheet** (whether via `/character-sheets`, MCP prompt `character_sheets`, or natural language), **ALWAYS** use Faste's standardized **3-panel single-face `16:9` layout** so downstream video/image reference models (`minimax-h3-ref2v`, `magi-2-ref2v`, `seedance-2.5`, `minimax-h3-image-edit`, `seedream-5.5-i2i`) detect **only one face** and never get confused between a tiny full-body face and a close-up face:
+
+1. **LEFT PANEL (Narrow Left Column — HEADLESS Front Body):** Framed strictly from the lower neck/collarbone down to the shoes; the top border cuts cleanly across the lower neck so the **head, jaw, chin, and face are 100% cropped out of frame**. **NEVER** write `"head to shoes"` or `"head to feet"` for the left panel.
+2. **MIDDLE PANEL (Narrow Center Column — Full 180° Back View):** Full head-to-shoes rear view seen directly from behind, showing back hairstyle and rear outfit details, face completely hidden.
+3. **RIGHT PANEL (Wider, Larger Right Hero Column — SOLE Visible Face):** Chest-up passport-photo style ID portrait squared **dead-straight at 0° frontal symmetry** (strictly NO head turn, NO three-quarter angle, NO head tilt, NO body rotation, both shoulders and ears level, nose & center garment detail aligned vertically, eyes straight into the lens).
+4. **Canvas & QA:** Uniform plain light-grey studio background with crisp thin white vertical dividers, soft even lighting, no text/labels. After `generate_media` succeeds, inspect the inline preview for all 3 panel invariants; if any invariant drifts (e.g., head/chin visible in the left panel or angled head on the right), report it clearly and ask the user before regenerating (never silently double-charge credits).
+
+---
+
 ## Creative Projects & Cross-Session DAG Flow Workflow
 
 Use Faste **Creative Projects** (`prj_*`) whenever the user is producing a multi-step campaign, storyboard, or chained image/video workflow — or asks to continue a project started in another AI session (Claude, ChatGPT, Codex, Hermes, etc.):
