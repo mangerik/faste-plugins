@@ -16,6 +16,7 @@ Read our full [Privacy Policy](https://faste.dev/privacy) for retention, subproc
 - **Slash Commands**:
   - `/generate-image` — Generate or edit an AI image safely with schema and cost checks
   - `/generate-video` — Generate or animate an AI video with mandatory pre-flight cost confirmation
+  - `/character-sheets` — Generate a standardized 3-panel single-face character reference sheet (headless front full-body, back full-body, and large 0° frontal ID portrait)
   - `/check-balance` — Inspect credits, concurrency limits, and active API key budget guardrails
   - `/topup-credits` — Generate a QRIS top-up link (requires `billing:write`) and verify settlement
 

@@ -2,9 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "dev.faste/faste-media-mcp",
   "title": "Faste Media",
-  "description": "AI image & video generation MCP server (16 models, DAG projects, MCP Apps UI, OAuth 2.1).",
+  "description": "AI image & video generation MCP server (18 models, DAG projects, MCP Apps UI, OAuth 2.1).",
   "version": "1.4.0",
-  "websiteUrl": "https://faste.dev/en/mcp",
+  "websiteUrl": "https://faste.dev/mcp",
   "repository": {
     "url": "https://github.com/mangerik/faste-plugins",
     "source": "github"
@@ -41,17 +41,17 @@
     }
   ],
   "meta": {
-    "homepage": "https://faste.dev/en",
-    "mcpLanding": "https://faste.dev/en/mcp",
-    "modelsCatalog": "https://faste.dev/en/models",
-    "pricing": "https://faste.dev/en/pricing",
-    "templates": "https://faste.dev/en/templates",
-    "documentation": "https://faste.dev/en/docs/mcp-server",
+    "homepage": "https://faste.dev",
+    "mcpLanding": "https://faste.dev/mcp",
+    "modelsCatalog": "https://faste.dev/models",
+    "pricing": "https://faste.dev/pricing",
+    "templates": "https://faste.dev/templates",
+    "documentation": "https://faste.dev/docs/mcp-server",
     "openapi": "https://faste.dev/openapi.json",
     "llmsTxt": "https://faste.dev/llms.txt",
     "privacyPolicy": "https://faste.dev/privacy",
     "termsOfService": "https://faste.dev/terms",
-    "changelog": "https://faste.dev/en/changelog",
+    "changelog": "https://faste.dev/changelog",
     "auth": {
       "type": "oauth2.1",
       "pkce": "S256",
